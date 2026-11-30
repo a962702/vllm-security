@@ -261,8 +261,14 @@ function renderTrendChart(history, version, variant, phase) {
     spanGaps: false,
   }));
 
+  // Update the existing chart in place: destroy() shrinks the canvas back to
+  // its height="120" attribute, and the shorter page clamps the scroll
+  // position, so a reader scrolled down jumps up on every selector change.
   if (trendChart) {
-    trendChart.destroy();
+    trendChart.data.labels = dates;
+    trendChart.data.datasets = datasets;
+    trendChart.update();
+    return;
   }
   trendChart = new Chart(document.getElementById("trend-chart"), {
     type: "line",
