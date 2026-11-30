@@ -16,10 +16,37 @@
   --sev-medium: #93691a;
   --sev-low: #4c6b56;
   --sev-unknown: #6b6a63;
+  --chart-grid: rgba(27, 42, 46, 0.1);
+  color-scheme: light;
+}
+
+/* Night-shift ledger: follows the system unless the visitor picks a theme
+   (data-theme on <html>, set before first paint). The block is repeated
+   because a media query can't share declarations with an attribute selector. */
+:root[data-theme="dark"] {
+  --bg: #12181a;
+  --surface: #1a2224;
+  --ink: #e9e6db;
+  --ink-soft: #a9b0ac;
+  --border: #364240;
+  --border-strong: #4a5a56;
+  --accent-resolved: #6fbf8f;
+  --accent-resolved-bg: #1e2e26;
+  --accent-remaining: #e08363;
+  --accent-remaining-bg: #33241d;
+  --accent-new: #d9b25e;
+  --accent-new-bg: #352a15;
+  --sev-critical: #e2685a;
+  --sev-high: #e08363;
+  --sev-medium: #d9b25e;
+  --sev-low: #8fb99e;
+  --sev-unknown: #9a998f;
+  --chart-grid: rgba(233, 230, 219, 0.12);
+  color-scheme: dark;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #12181a;
     --surface: #1a2224;
     --ink: #e9e6db;
@@ -37,6 +64,8 @@
     --sev-medium: #d9b25e;
     --sev-low: #8fb99e;
     --sev-unknown: #9a998f;
+    --chart-grid: rgba(233, 230, 219, 0.12);
+    color-scheme: dark;
   }
 }
 
@@ -110,6 +139,30 @@ h2 {
   font-size: clamp(1.8rem, 4vw, 2.7rem);
   font-weight: 800;
   line-height: 1.05;
+}
+
+.masthead-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+.theme-toggle {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  background: transparent;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 3px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  color: var(--ink);
+  border-color: var(--ink);
 }
 
 .stamp-plate {
@@ -492,6 +545,7 @@ th, td {
 }
 
 .filter-chip:focus-visible,
+.theme-toggle:focus-visible,
 .copy-btn:focus-visible,
 .stamp-button:focus-visible,
 .prompt-preview summary:focus-visible {
@@ -719,6 +773,10 @@ table.dataTable thead th.sorting_desc::after { content: "\2193"; color: var(--in
 
   .stamp-plate {
     white-space: normal;
+  }
+
+  .masthead-meta {
+    align-items: flex-start;
   }
 
   .manifest-slips {

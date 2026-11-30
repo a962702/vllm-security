@@ -4,6 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>vLLM Image Security Scan</title>
+  <script>
+    // Apply the saved theme before first paint so the page never flashes.
+    try {
+      const theme = localStorage.getItem("theme");
+      if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -22,7 +29,10 @@
       <span class="eyebrow">Container Inspection Manifest</span>
       <h1>vLLM Official Image Security Scan</h1>
     </div>
-    <div class="stamp-plate" id="updated-at">Loading&hellip;</div>
+    <div class="masthead-meta">
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: system</button>
+      <div class="stamp-plate" id="updated-at">Loading&hellip;</div>
+    </div>
   </header>
 
   <nav class="tab-bar" role="tablist">

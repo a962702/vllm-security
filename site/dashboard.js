@@ -239,12 +239,56 @@ function populateTrendControls(history, currentKeys) {
 }
 
 let trendChart = null;
+let chartRedraw = null;
+
+// ---------- theme ----------
+
+// "system" follows prefers-color-scheme; "light"/"dark" are saved choices.
+const THEMES = ["system", "light", "dark"];
+
+function currentTheme() {
+  return document.documentElement.dataset.theme ?? "system";
+}
+
+function applyTheme(theme) {
+  if (theme === "system") delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = theme;
+  try {
+    if (theme === "system") localStorage.removeItem("theme");
+    else localStorage.setItem("theme", theme);
+  } catch {
+    // storage unavailable (private mode); the choice lasts for this page only
+  }
+  const button = document.getElementById("theme-toggle");
+  button.textContent = `Theme: ${theme}`;
+  button.title = "Switch between system, light and dark";
+  chartRedraw?.();
+}
+
+function wireTheme() {
+  const button = document.getElementById("theme-toggle");
+  button.addEventListener("click", () => {
+    const next = THEMES[(THEMES.indexOf(currentTheme()) + 1) % THEMES.length];
+    applyTheme(next);
+  });
+  // A system switch matters only while following the system.
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+    if (currentTheme() === "system") chartRedraw?.();
+  });
+  applyTheme(currentTheme());
+}
+
+// Chart.js draws on canvas, so it reads the theme's colors explicitly.
+function chartColors() {
+  const css = getComputedStyle(document.documentElement);
+  return { text: css.getPropertyValue("--ink-soft").trim(), grid: css.getPropertyValue("--chart-grid").trim() };
+}
 
 // One version+variant+phase at a time (picked via #trend-controls), plotted as
 // severity-count-over-time -- narrower than the old all-tags view but every line
 // is now readable, and the dropdown lets you pull up any tag's own history instead
 // of hunting for its color in a legend of 20+ overlapping series.
-function renderTrendChart(history, version, variant, phase) {
+function renderTrendChart(history, version, variant, phase, rebuild = false) {
   const rows = history
     .filter((row) => row.version === version && row.variant === variant)
     .sort((a, b) => a.date.localeCompare(b.date));
@@ -261,9 +305,19 @@ function renderTrendChart(history, version, variant, phase) {
     spanGaps: false,
   }));
 
+  const colors = chartColors();
+  Chart.defaults.font.family = '"IBM Plex Sans", sans-serif';
+  Chart.defaults.color = colors.text;
+  Chart.defaults.borderColor = colors.grid;
   // Update the existing chart in place: destroy() shrinks the canvas back to
   // its height="120" attribute, and the shorter page clamps the scroll
   // position, so a reader scrolled down jumps up on every selector change.
+  // A theme switch still rebuilds: update() keeps the colors the chart
+  // resolved from Chart.defaults when it was created.
+  if (trendChart && rebuild) {
+    trendChart.destroy();
+    trendChart = null;
+  }
   if (trendChart) {
     trendChart.data.labels = dates;
     trendChart.data.datasets = datasets;
@@ -287,14 +341,15 @@ function wireTrendControls(history, currentKeys) {
   const variantSelect = document.getElementById("trend-variant");
   const typeSelect = document.getElementById("trend-type");
 
-  const redraw = () => {
+  const redraw = (rebuild = false) => {
     if (!versionSelect.value || !variantSelect.value) return;
-    renderTrendChart(history, versionSelect.value, variantSelect.value, typeSelect.value);
+    renderTrendChart(history, versionSelect.value, variantSelect.value, typeSelect.value, rebuild);
   };
 
-  versionSelect.addEventListener("change", redraw);
-  variantSelect.addEventListener("change", redraw);
-  typeSelect.addEventListener("change", redraw);
+  versionSelect.addEventListener("change", () => redraw());
+  variantSelect.addEventListener("change", () => redraw());
+  typeSelect.addEventListener("change", () => redraw());
+  chartRedraw = () => { if (trendChart) redraw(true); };
 
   populateTrendControls(history, currentKeys);
   redraw();
@@ -709,6 +764,7 @@ function wireTabs() {
 }
 
 async function main() {
+  wireTheme();
   const summary = await loadJson("results/latest/summary.json");
   latestSummary = summary;
   renderManifest(summary);
