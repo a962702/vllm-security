@@ -43,42 +43,42 @@ vLLM builds — functional correctness is not guaranteed.
 
 <!-- scan-summary:start -->
 
-_Last scanned: 2026-12-02T00:45:04Z_ · [Full dashboard](https://a962702.github.io/vllm-security/)
+_Last scanned: 2026-12-03T00:36:52Z_ · [Full dashboard](https://a962702.github.io/vllm-security/)
 
 | Version | Variant | Before (C/H/M/L/U) | After (C/H/M/L/U) | Status | Patched Image |
 |---|---|---|---|---|---|
-| nightly | gpu | 13/192/1264/379/0 | 13/185/1227/326/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:nightly-20261202 |
-| nightly | cpu | 26/527/1768/1102/0 | 26/524/1698/1100/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:nightly-20261202 |
-| nightly | rocm | 26/537/2543/1176/0 | 26/524/2350/1140/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:nightly-20261202 |
-| v0.34.0 | gpu | 18/334/1737/662/0 | 13/185/1256/327/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.34.0-20261202 |
-| v0.34.0 | cpu | 28/598/1976/1289/0 | 26/524/1698/1100/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.34.0-20261202 |
-| v0.34.0 | rocm | 31/611/2679/1334/0 | 27/525/2350/1140/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.34.0-20261202 |
-| v0.33.0 | gpu | 52/870/2418/1688/0 | 13/185/1256/327/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.33.0-20261202 |
-| v0.33.0 | cpu | 30/607/2008/1296/0 | 26/524/1698/1100/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.33.0-20261202 |
-| v0.33.0 | rocm | 49/888/1704/1790/0 | 27/525/1077/1129/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.33.0-20261202 |
-| v0.32.0 | gpu | 55/875/2424/1688/0 | 13/185/1256/327/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.32.0-20261202 |
-| v0.32.0 | cpu | 50/886/2316/1764/0 | 26/524/1698/1100/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.32.0-20261202 |
-| v0.32.0 | rocm | 101/1399/2672/2562/0 | 27/525/1075/1124/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.32.0-20261202 |
-| v0.31.0 | gpu | 78/1177/2799/2176/0 | 14/187/1262/328/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.31.0-20261202 |
-| v0.31.0 | cpu | 55/927/2377/1798/0 | 26/526/1704/1101/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.31.0-20261202 |
-| v0.31.0 | rocm | 101/1414/2700/2583/0 | 27/527/1081/1125/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.31.0-20261202 |
-| v0.30.0 | gpu | 83/1248/2953/2263/0 | 14/189/1262/327/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.30.0-20261202 |
-| v0.30.0 | cpu | 7/50/47/13/0 | 0/4/8/2/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.30.0-20261202 |
-| v0.30.0 | rocm | 101/1417/2748/2584/0 | 27/529/1082/1126/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.30.0-20261202 |
-| v0.29.0 | gpu | 84/1256/3086/2262/0 | 14/189/1269/328/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.29.0-20261202 |
-| v0.29.0 | cpu | 78/1199/2765/2180/0 | 26/528/1704/1099/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.29.0-20261202 |
-| v0.29.0 | rocm | 102/1425/2800/2583/0 | 27/529/1089/1127/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.29.0-20261202 |
-| v0.28.0 | gpu | 87/1281/3209/2311/0 | 14/189/1269/328/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.28.0-20261202 |
-| v0.28.0 | cpu | 78/1200/2823/2185/0 | 26/528/1704/1099/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.28.0-20261202 |
-| v0.28.0 | rocm | 101/1426/2830/2585/0 | 26/529/1087/1127/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.28.0-20261202 |
-| v0.27.1 | gpu | 80/1219/2988/2266/0 | 27/528/1721/1130/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.27.1-20261202 |
-| v0.27.1 | cpu | 78/1203/2836/2185/0 | 26/528/1706/1099/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.27.1-20261202 |
-| v0.27.1 | rocm | 101/1427/2863/2594/0 | 26/529/1099/1137/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.27.1-20261202 |
-| v0.27.0 | gpu | 80/1219/2988/2266/0 | 27/528/1721/1130/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.27.0-20261202 |
-| v0.27.0 | cpu | 78/1203/2836/2185/0 | 26/528/1706/1099/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.27.0-20261202 |
-| v0.27.0 | rocm | 101/1427/2863/2594/0 | 26/529/1099/1137/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.27.0-20261202 |
-| v0.26.0 | gpu | 81/1225/3012/2268/0 | 27/528/1722/1131/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.26.0-20261202 |
-| v0.26.0 | cpu | 79/1209/2879/2192/0 | 26/528/1707/1100/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.26.0-20261202 |
-| v0.26.0 | rocm | 100/1423/2863/2593/0 | 26/529/1100/1137/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.26.0-20261202 |
+| nightly | gpu | 26/334/1610/752/0 | 26/327/1575/701/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:nightly-20261203 |
+| nightly | cpu | 35/636/2063/1365/0 | 35/633/1975/1363/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:nightly-20261203 |
+| nightly | rocm | 35/646/2841/1439/0 | 35/633/2642/1403/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:nightly-20261203 |
+| v0.34.0 | gpu | 31/476/2133/1037/0 | 26/327/1596/702/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.34.0-20261203 |
+| v0.34.0 | cpu | 37/707/2271/1552/0 | 35/633/1975/1363/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.34.0-20261203 |
+| v0.34.0 | rocm | 40/720/2977/1597/0 | 36/634/2642/1403/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.34.0-20261203 |
+| v0.33.0 | gpu | 65/1012/2814/2063/0 | 26/327/1596/702/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.33.0-20261203 |
+| v0.33.0 | cpu | 39/716/2303/1559/0 | 35/633/1975/1363/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.33.0-20261203 |
+| v0.33.0 | rocm | 58/997/1998/2053/0 | 36/634/1365/1392/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.33.0-20261203 |
+| v0.32.0 | gpu | 68/1017/2820/2063/0 | 26/327/1596/702/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.32.0-20261203 |
+| v0.32.0 | cpu | 59/995/2611/2027/0 | 35/633/1975/1363/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.32.0-20261203 |
+| v0.32.0 | rocm | 110/1508/2971/2825/0 | 36/634/1368/1387/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.32.0-20261203 |
+| v0.31.0 | gpu | 91/1319/3195/2551/0 | 27/329/1602/703/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.31.0-20261203 |
+| v0.31.0 | cpu | 64/1036/2672/2061/0 | 35/635/1981/1364/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.31.0-20261203 |
+| v0.31.0 | rocm | 110/1523/2999/2846/0 | 36/636/1374/1388/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.31.0-20261203 |
+| v0.30.0 | gpu | 96/1390/3349/2638/0 | 27/331/1602/702/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.30.0-20261203 |
+| v0.30.0 | cpu | 7/50/47/13/0 | 0/4/8/2/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.30.0-20261203 |
+| v0.30.0 | rocm | 110/1526/3047/2847/0 | 36/638/1375/1389/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.30.0-20261203 |
+| v0.29.0 | gpu | 97/1398/3482/2637/0 | 27/331/1609/703/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.29.0-20261203 |
+| v0.29.0 | cpu | 87/1308/3060/2443/0 | 35/637/1981/1362/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.29.0-20261203 |
+| v0.29.0 | rocm | 111/1534/3099/2846/0 | 36/638/1382/1390/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.29.0-20261203 |
+| v0.28.0 | gpu | 100/1423/3605/2686/0 | 27/331/1609/703/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.28.0-20261203 |
+| v0.28.0 | cpu | 87/1309/3118/2448/0 | 35/637/1981/1362/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.28.0-20261203 |
+| v0.28.0 | rocm | 110/1535/3129/2848/0 | 35/638/1380/1390/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.28.0-20261203 |
+| v0.27.1 | gpu | 89/1328/3279/2528/0 | 36/637/2012/1392/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.27.1-20261203 |
+| v0.27.1 | cpu | 87/1312/3131/2448/0 | 35/637/1983/1362/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.27.1-20261203 |
+| v0.27.1 | rocm | 110/1536/3162/2857/0 | 35/638/1392/1400/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.27.1-20261203 |
+| v0.27.0 | gpu | 89/1328/3279/2528/0 | 36/637/2012/1392/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.27.0-20261203 |
+| v0.27.0 | cpu | 87/1312/3131/2448/0 | 35/637/1983/1362/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.27.0-20261203 |
+| v0.27.0 | rocm | 110/1536/3162/2857/0 | 35/638/1392/1400/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.27.0-20261203 |
+| v0.26.0 | gpu | 90/1334/3303/2530/0 | 36/637/2013/1393/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai:v0.26.0-20261203 |
+| v0.26.0 | cpu | 88/1318/3174/2455/0 | 35/637/1984/1363/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.26.0-20261203 |
+| v0.26.0 | rocm | 109/1532/3162/2856/0 | 35/638/1393/1400/0 | ok | ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.26.0-20261203 |
 
 <!-- scan-summary:end -->
