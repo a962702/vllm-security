@@ -1,0 +1,1163 @@
+[
+  {
+    "version": "nightly",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:nightly",
+    "scanned_at": "2026-12-19T01:03:47Z",
+    "before": {
+      "CRITICAL": 43,
+      "HIGH": 607,
+      "MEDIUM": 1968,
+      "LOW": 1218,
+      "UNKNOWN": 0,
+      "total": 3836
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 591,
+      "MEDIUM": 1909,
+      "LOW": 1167,
+      "UNKNOWN": 0,
+      "total": 3710
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:nightly-20261219",
+    "python_patch": {
+      "upgraded": 2,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "nightly",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:nightly",
+    "scanned_at": "2026-12-19T00:53:58Z",
+    "before": {
+      "CRITICAL": 50,
+      "HIGH": 838,
+      "MEDIUM": 2148,
+      "LOW": 1695,
+      "UNKNOWN": 0,
+      "total": 4731
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 835,
+      "MEDIUM": 2146,
+      "LOW": 1693,
+      "UNKNOWN": 0,
+      "total": 4724
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:nightly-20261219",
+    "python_patch": {
+      "upgraded": 2,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "nightly",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:nightly",
+    "scanned_at": "2026-12-19T01:04:39Z",
+    "before": {
+      "CRITICAL": 50,
+      "HIGH": 859,
+      "MEDIUM": 3075,
+      "LOW": 1781,
+      "UNKNOWN": 0,
+      "total": 5765
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 835,
+      "MEDIUM": 2801,
+      "LOW": 1731,
+      "UNKNOWN": 0,
+      "total": 5417
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:nightly-20261219",
+    "python_patch": {
+      "upgraded": 6,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.35.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.35.0",
+    "scanned_at": "2026-12-19T01:08:46Z",
+    "before": {
+      "CRITICAL": 43,
+      "HIGH": 607,
+      "MEDIUM": 2135,
+      "LOW": 1248,
+      "UNKNOWN": 0,
+      "total": 4033
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 591,
+      "MEDIUM": 1914,
+      "LOW": 1191,
+      "UNKNOWN": 0,
+      "total": 3739
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.35.0-20261219",
+    "python_patch": {
+      "upgraded": 2,
+      "failed": 0,
+      "blocked": 1,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.35.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.35.0",
+    "scanned_at": "2026-12-19T00:53:53Z",
+    "before": {
+      "CRITICAL": 50,
+      "HIGH": 844,
+      "MEDIUM": 2320,
+      "LOW": 1708,
+      "UNKNOWN": 0,
+      "total": 4922
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 835,
+      "MEDIUM": 2146,
+      "LOW": 1692,
+      "UNKNOWN": 0,
+      "total": 4723
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.35.0-20261219",
+    "python_patch": {
+      "upgraded": 2,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.35.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.35.0",
+    "scanned_at": "2026-12-19T01:03:26Z",
+    "before": {
+      "CRITICAL": 50,
+      "HIGH": 859,
+      "MEDIUM": 3091,
+      "LOW": 1782,
+      "UNKNOWN": 0,
+      "total": 5782
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 835,
+      "MEDIUM": 2801,
+      "LOW": 1730,
+      "UNKNOWN": 0,
+      "total": 5416
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.35.0-20261219",
+    "python_patch": {
+      "upgraded": 6,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.34.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.34.0",
+    "scanned_at": "2026-12-19T01:07:28Z",
+    "before": {
+      "CRITICAL": 48,
+      "HIGH": 758,
+      "MEDIUM": 2793,
+      "LOW": 1539,
+      "UNKNOWN": 0,
+      "total": 5138
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 591,
+      "MEDIUM": 1924,
+      "LOW": 1168,
+      "UNKNOWN": 0,
+      "total": 3726
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.34.0-20261219",
+    "python_patch": {
+      "upgraded": 3,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.34.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.34.0",
+    "scanned_at": "2026-12-19T00:54:33Z",
+    "before": {
+      "CRITICAL": 52,
+      "HIGH": 919,
+      "MEDIUM": 2622,
+      "LOW": 1925,
+      "UNKNOWN": 0,
+      "total": 5518
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 835,
+      "MEDIUM": 2146,
+      "LOW": 1692,
+      "UNKNOWN": 0,
+      "total": 4723
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.34.0-20261219",
+    "python_patch": {
+      "upgraded": 3,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.34.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.34.0",
+    "scanned_at": "2026-12-19T01:00:52Z",
+    "before": {
+      "CRITICAL": 55,
+      "HIGH": 933,
+      "MEDIUM": 3395,
+      "LOW": 1970,
+      "UNKNOWN": 0,
+      "total": 6353
+    },
+    "after": {
+      "CRITICAL": 51,
+      "HIGH": 836,
+      "MEDIUM": 2801,
+      "LOW": 1730,
+      "UNKNOWN": 0,
+      "total": 5418
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.34.0-20261219",
+    "python_patch": {
+      "upgraded": 7,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "lmcache",
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.33.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.33.0",
+    "scanned_at": "2026-12-19T01:03:42Z",
+    "before": {
+      "CRITICAL": 82,
+      "HIGH": 1291,
+      "MEDIUM": 3473,
+      "LOW": 2564,
+      "UNKNOWN": 0,
+      "total": 7410
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 591,
+      "MEDIUM": 1924,
+      "LOW": 1168,
+      "UNKNOWN": 0,
+      "total": 3726
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.33.0-20261219",
+    "python_patch": {
+      "upgraded": 4,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.33.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.33.0",
+    "scanned_at": "2026-12-19T00:54:33Z",
+    "before": {
+      "CRITICAL": 54,
+      "HIGH": 928,
+      "MEDIUM": 2654,
+      "LOW": 1932,
+      "UNKNOWN": 0,
+      "total": 5568
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 835,
+      "MEDIUM": 2146,
+      "LOW": 1692,
+      "UNKNOWN": 0,
+      "total": 4723
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.33.0-20261219",
+    "python_patch": {
+      "upgraded": 4,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.33.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.33.0",
+    "scanned_at": "2026-12-19T01:24:40Z",
+    "before": {
+      "CRITICAL": 73,
+      "HIGH": 1209,
+      "MEDIUM": 2385,
+      "LOW": 2425,
+      "UNKNOWN": 0,
+      "total": 6092
+    },
+    "after": {
+      "CRITICAL": 51,
+      "HIGH": 836,
+      "MEDIUM": 1508,
+      "LOW": 1718,
+      "UNKNOWN": 0,
+      "total": 4113
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.33.0-20261219",
+    "python_patch": {
+      "upgraded": 4,
+      "failed": 0,
+      "blocked": 1,
+      "pip_removed": true,
+      "skipped": [
+        "lmcache",
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.32.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.32.0",
+    "scanned_at": "2026-12-19T01:01:03Z",
+    "before": {
+      "CRITICAL": 85,
+      "HIGH": 1296,
+      "MEDIUM": 3479,
+      "LOW": 2564,
+      "UNKNOWN": 0,
+      "total": 7424
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 591,
+      "MEDIUM": 1924,
+      "LOW": 1168,
+      "UNKNOWN": 0,
+      "total": 3726
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.32.0-20261219",
+    "python_patch": {
+      "upgraded": 7,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.32.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.32.0",
+    "scanned_at": "2026-12-19T00:54:04Z",
+    "before": {
+      "CRITICAL": 74,
+      "HIGH": 1206,
+      "MEDIUM": 2962,
+      "LOW": 2400,
+      "UNKNOWN": 0,
+      "total": 6642
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 835,
+      "MEDIUM": 2146,
+      "LOW": 1692,
+      "UNKNOWN": 0,
+      "total": 4723
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.32.0-20261219",
+    "python_patch": {
+      "upgraded": 6,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.32.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.32.0",
+    "scanned_at": "2026-12-19T01:12:12Z",
+    "before": {
+      "CRITICAL": 125,
+      "HIGH": 1719,
+      "MEDIUM": 3364,
+      "LOW": 3198,
+      "UNKNOWN": 0,
+      "total": 8406
+    },
+    "after": {
+      "CRITICAL": 51,
+      "HIGH": 836,
+      "MEDIUM": 1530,
+      "LOW": 1712,
+      "UNKNOWN": 0,
+      "total": 4129
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.32.0-20261219",
+    "python_patch": {
+      "upgraded": 7,
+      "failed": 0,
+      "blocked": 1,
+      "pip_removed": false,
+      "skipped": [
+        "lmcache",
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.31.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.31.0",
+    "scanned_at": "2026-12-19T01:07:08Z",
+    "before": {
+      "CRITICAL": 108,
+      "HIGH": 1598,
+      "MEDIUM": 3853,
+      "LOW": 3050,
+      "UNKNOWN": 0,
+      "total": 8609
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 593,
+      "MEDIUM": 1930,
+      "LOW": 1169,
+      "UNKNOWN": 0,
+      "total": 3735
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.31.0-20261219",
+    "python_patch": {
+      "upgraded": 10,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.31.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.31.0",
+    "scanned_at": "2026-12-19T01:00:06Z",
+    "before": {
+      "CRITICAL": 79,
+      "HIGH": 1247,
+      "MEDIUM": 3022,
+      "LOW": 2432,
+      "UNKNOWN": 0,
+      "total": 6780
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 837,
+      "MEDIUM": 2152,
+      "LOW": 1693,
+      "UNKNOWN": 0,
+      "total": 4732
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.31.0-20261219",
+    "python_patch": {
+      "upgraded": 8,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.31.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.31.0",
+    "scanned_at": "2026-12-19T01:15:52Z",
+    "before": {
+      "CRITICAL": 125,
+      "HIGH": 1734,
+      "MEDIUM": 3391,
+      "LOW": 3217,
+      "UNKNOWN": 0,
+      "total": 8467
+    },
+    "after": {
+      "CRITICAL": 51,
+      "HIGH": 838,
+      "MEDIUM": 1536,
+      "LOW": 1713,
+      "UNKNOWN": 0,
+      "total": 4138
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.31.0-20261219",
+    "python_patch": {
+      "upgraded": 8,
+      "failed": 0,
+      "blocked": 1,
+      "pip_removed": false,
+      "skipped": [
+        "lmcache",
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.30.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.30.0",
+    "scanned_at": "2026-12-19T01:03:27Z",
+    "before": {
+      "CRITICAL": 113,
+      "HIGH": 1669,
+      "MEDIUM": 4007,
+      "LOW": 3137,
+      "UNKNOWN": 0,
+      "total": 8926
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 595,
+      "MEDIUM": 1931,
+      "LOW": 1169,
+      "UNKNOWN": 0,
+      "total": 3738
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.30.0-20261219",
+    "python_patch": {
+      "upgraded": 12,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.30.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.30.0",
+    "scanned_at": "2026-12-19T01:06:20Z",
+    "before": {
+      "CRITICAL": 7,
+      "HIGH": 50,
+      "MEDIUM": 53,
+      "LOW": 36,
+      "UNKNOWN": 0,
+      "total": 146
+    },
+    "after": {
+      "CRITICAL": 0,
+      "HIGH": 4,
+      "MEDIUM": 10,
+      "LOW": 2,
+      "UNKNOWN": 0,
+      "total": 16
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.30.0-20261219",
+    "python_patch": {
+      "upgraded": 9,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.30.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.30.0",
+    "scanned_at": "2026-12-19T01:06:34Z",
+    "before": {
+      "CRITICAL": 125,
+      "HIGH": 1737,
+      "MEDIUM": 3439,
+      "LOW": 3218,
+      "UNKNOWN": 0,
+      "total": 8519
+    },
+    "after": {
+      "CRITICAL": 51,
+      "HIGH": 840,
+      "MEDIUM": 1537,
+      "LOW": 1714,
+      "UNKNOWN": 0,
+      "total": 4142
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.30.0-20261219",
+    "python_patch": {
+      "upgraded": 11,
+      "failed": 0,
+      "blocked": 1,
+      "pip_removed": false,
+      "skipped": [
+        "lmcache",
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.29.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.29.0",
+    "scanned_at": "2026-12-19T01:01:15Z",
+    "before": {
+      "CRITICAL": 114,
+      "HIGH": 1677,
+      "MEDIUM": 4140,
+      "LOW": 3136,
+      "UNKNOWN": 0,
+      "total": 9067
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 595,
+      "MEDIUM": 1938,
+      "LOW": 1170,
+      "UNKNOWN": 0,
+      "total": 3746
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.29.0-20261219",
+    "python_patch": {
+      "upgraded": 14,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.29.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.29.0",
+    "scanned_at": "2026-12-19T00:58:39Z",
+    "before": {
+      "CRITICAL": 102,
+      "HIGH": 1518,
+      "MEDIUM": 3389,
+      "LOW": 2814,
+      "UNKNOWN": 0,
+      "total": 7823
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 839,
+      "MEDIUM": 2140,
+      "LOW": 1692,
+      "UNKNOWN": 0,
+      "total": 4721
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.29.0-20261219",
+    "python_patch": {
+      "upgraded": 11,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.29.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.29.0",
+    "scanned_at": "2026-12-19T01:20:07Z",
+    "before": {
+      "CRITICAL": 126,
+      "HIGH": 1745,
+      "MEDIUM": 3491,
+      "LOW": 3217,
+      "UNKNOWN": 0,
+      "total": 8579
+    },
+    "after": {
+      "CRITICAL": 51,
+      "HIGH": 840,
+      "MEDIUM": 1544,
+      "LOW": 1715,
+      "UNKNOWN": 0,
+      "total": 4150
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.29.0-20261219",
+    "python_patch": {
+      "upgraded": 13,
+      "failed": 0,
+      "blocked": 1,
+      "pip_removed": false,
+      "skipped": [
+        "lmcache",
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.28.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.28.0",
+    "scanned_at": "2026-12-19T01:01:15Z",
+    "before": {
+      "CRITICAL": 117,
+      "HIGH": 1702,
+      "MEDIUM": 4263,
+      "LOW": 3185,
+      "UNKNOWN": 0,
+      "total": 9267
+    },
+    "after": {
+      "CRITICAL": 43,
+      "HIGH": 595,
+      "MEDIUM": 1938,
+      "LOW": 1170,
+      "UNKNOWN": 0,
+      "total": 3746
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.28.0-20261219",
+    "python_patch": {
+      "upgraded": 15,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.28.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.28.0",
+    "scanned_at": "2026-12-19T00:55:06Z",
+    "before": {
+      "CRITICAL": 102,
+      "HIGH": 1519,
+      "MEDIUM": 3447,
+      "LOW": 2819,
+      "UNKNOWN": 0,
+      "total": 7887
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 839,
+      "MEDIUM": 2140,
+      "LOW": 1692,
+      "UNKNOWN": 0,
+      "total": 4721
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.28.0-20261219",
+    "python_patch": {
+      "upgraded": 12,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.28.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.28.0",
+    "scanned_at": "2026-12-19T01:24:26Z",
+    "before": {
+      "CRITICAL": 125,
+      "HIGH": 1746,
+      "MEDIUM": 3521,
+      "LOW": 3219,
+      "UNKNOWN": 0,
+      "total": 8611
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 840,
+      "MEDIUM": 1542,
+      "LOW": 1715,
+      "UNKNOWN": 0,
+      "total": 4147
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.28.0-20261219",
+    "python_patch": {
+      "upgraded": 15,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": false,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.27.1",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.27.1",
+    "scanned_at": "2026-12-19T01:16:17Z",
+    "before": {
+      "CRITICAL": 104,
+      "HIGH": 1539,
+      "MEDIUM": 3652,
+      "LOW": 2898,
+      "UNKNOWN": 0,
+      "total": 8193
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 839,
+      "MEDIUM": 2169,
+      "LOW": 1722,
+      "UNKNOWN": 0,
+      "total": 4780
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.27.1-20261219",
+    "python_patch": {
+      "upgraded": 16,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.27.1",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.27.1",
+    "scanned_at": "2026-12-19T01:01:27Z",
+    "before": {
+      "CRITICAL": 102,
+      "HIGH": 1522,
+      "MEDIUM": 3460,
+      "LOW": 2819,
+      "UNKNOWN": 0,
+      "total": 7903
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 839,
+      "MEDIUM": 2142,
+      "LOW": 1692,
+      "UNKNOWN": 0,
+      "total": 4723
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.27.1-20261219",
+    "python_patch": {
+      "upgraded": 13,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.27.1",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.27.1",
+    "scanned_at": "2026-12-19T01:04:21Z",
+    "before": {
+      "CRITICAL": 125,
+      "HIGH": 1747,
+      "MEDIUM": 3563,
+      "LOW": 3228,
+      "UNKNOWN": 0,
+      "total": 8663
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 840,
+      "MEDIUM": 1544,
+      "LOW": 1725,
+      "UNKNOWN": 0,
+      "total": 4159
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.27.1-20261219",
+    "python_patch": {
+      "upgraded": 16,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": false,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.27.0",
+    "variant": "gpu",
+    "image": "vllm/vllm-openai:v0.27.0",
+    "scanned_at": "2026-12-19T01:06:20Z",
+    "before": {
+      "CRITICAL": 104,
+      "HIGH": 1539,
+      "MEDIUM": 3652,
+      "LOW": 2898,
+      "UNKNOWN": 0,
+      "total": 8193
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 839,
+      "MEDIUM": 2169,
+      "LOW": 1722,
+      "UNKNOWN": 0,
+      "total": 4780
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai:v0.27.0-20261219",
+    "python_patch": {
+      "upgraded": 16,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.27.0",
+    "variant": "cpu",
+    "image": "vllm/vllm-openai-cpu:v0.27.0",
+    "scanned_at": "2026-12-19T01:07:00Z",
+    "before": {
+      "CRITICAL": 102,
+      "HIGH": 1522,
+      "MEDIUM": 3460,
+      "LOW": 2819,
+      "UNKNOWN": 0,
+      "total": 7903
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 839,
+      "MEDIUM": 2142,
+      "LOW": 1692,
+      "UNKNOWN": 0,
+      "total": 4723
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-cpu:v0.27.0-20261219",
+    "python_patch": {
+      "upgraded": 13,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": true,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  },
+  {
+    "version": "v0.27.0",
+    "variant": "rocm",
+    "image": "vllm/vllm-openai-rocm:v0.27.0",
+    "scanned_at": "2026-12-19T01:18:31Z",
+    "before": {
+      "CRITICAL": 125,
+      "HIGH": 1747,
+      "MEDIUM": 3563,
+      "LOW": 3228,
+      "UNKNOWN": 0,
+      "total": 8663
+    },
+    "after": {
+      "CRITICAL": 50,
+      "HIGH": 840,
+      "MEDIUM": 1544,
+      "LOW": 1725,
+      "UNKNOWN": 0,
+      "total": 4159
+    },
+    "system_upgrade_ok": true,
+    "python_upgrade_ok": true,
+    "patched_image": "ghcr.io/a962702/vllm-security/vllm-openai-rocm:v0.27.0-20261219",
+    "python_patch": {
+      "upgraded": 16,
+      "failed": 0,
+      "blocked": 0,
+      "pip_removed": false,
+      "skipped": [
+        "setuptools"
+      ]
+    },
+    "status": "ok"
+  }
+]
