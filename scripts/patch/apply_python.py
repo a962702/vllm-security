@@ -9,6 +9,8 @@ Each package is upgraded on its own:
     their installed version or newer), so the resolver can move a family pinned
     together (opentelemetry-api/-sdk/-proto) instead of leaving their
     requirements broken; anything not needed stays put;
+  * if that is blocked, it is retried without the dependents whose requirements
+    the image already ships broken, as those can't be satisfied in place;
   * nothing is built from source (--no-build / --only-binary);
   * if the result downgrades or removes anything, or has dependency conflicts
     that weren't there before, every changed package is put back.
@@ -221,8 +223,26 @@ def upgrade(pkg: dict, tools: dict[str, list[str]], python: str) -> dict:
         return {"name": pkg["name"], "status": "already", "version": have}
 
     baseline = dependency_issues(tools["check"])
+    related = dependents(target, before)
+    result = attempt(pkg, tools, python, before, baseline, related)
+    # Requesting a dependent makes the resolver honour all its requirements, even
+    # ones the image ships broken: lmcache caps opentelemetry-api at 1.40.0, vllm
+    # installs a newer one, so every upgrade lmcache depends on would downgrade
+    # it. Leave those dependents alone; new conflicts are still checked for.
+    broken = related & set(baseline.values())
+    if result["status"] == "blocked" and broken:
+        print(f"{pkg['name']} blocked ({result['reason']}); retrying without {', '.join(sorted(broken))}", flush=True)
+        result = attempt(pkg, tools, python, before, baseline, related - broken)
+    return result
+
+
+def attempt(pkg: dict, tools: dict[str, list[str]], python: str, before: dict[str, dict],
+            baseline: dict[str, str], related: set[str]) -> dict:
+    """Install pkg with the related dependents; roll back unless the result is clean."""
+    target = normalize(pkg["name"])
+    have = before.get(target, {}).get("version")
     # Dependents may move forward with the target, never back.
-    requests = [pkg["spec"], *(f"{n}>={before[n]['version']}" for n in sorted(dependents(target, before)))]
+    requests = [pkg["spec"], *(f"{n}>={before[n]['version']}" for n in sorted(related))]
     proc = with_pins(tools["install"], before, requests)
     changes = version_changes(before, inspect_env(python))
     down = downgrades(changes)
